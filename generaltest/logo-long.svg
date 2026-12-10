@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 160">
+  <circle cx="80" cy="80" r="70" fill="#F3E6C4"/>
+  <circle cx="80" cy="80" r="58" fill="#2E7D4F"/>
+  <path d="M80 30 C60 48 58 70 80 86 C102 70 100 48 80 30 Z" fill="#A8D545"/>
+  <rect x="70" y="92" width="20" height="40" rx="3" fill="#FFF7EA"/>
+  <rect x="60" y="102" width="40" height="20" rx="3" fill="#FFF7EA"/>
+  <text x="168" y="94" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="56" fill="#2E7D4F">Grassrivers</text>
+  <text x="170" y="130" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="28" fill="#5A8F3A" letter-spacing="4">PHARMACY</text>
+</svg>

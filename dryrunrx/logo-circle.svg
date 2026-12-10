@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs><clipPath id="c"><circle cx="128" cy="128" r="112"/></clipPath></defs>
+  <circle cx="128" cy="128" r="120" fill="#2B1B3D"/>
+  <g clip-path="url(#c)">
+    <rect x="0" y="60" width="256" height="40" fill="#FF4FA3"/>
+    <rect x="0" y="108" width="256" height="34" fill="#FF8A5B"/>
+    <rect x="0" y="150" width="256" height="28" fill="#FFC857"/>
+    <rect x="0" y="186" width="256" height="70" fill="#19C2D8"/>
+  </g>
+  <rect x="104" y="70" width="48" height="124" rx="6" fill="#FFF7EA"/>
+  <rect x="66" y="108" width="124" height="48" rx="6" fill="#FFF7EA"/>
+  <text x="128" y="143" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="34" fill="#2B1B3D">DR</text>
+</svg>
